@@ -1,0 +1,33 @@
+{
+  "name": "discord-bot-base",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "author": "Rafael da Silva <https://github.com/realkalashnikov>",
+  "scripts": {
+    "start": "bun run src/shard.js",
+    "dev": "bun run src/index.js",
+    "dev:watch": "bun --watch src/index.js"
+  },
+  "imports": {
+    "#database/*": "./src/database/*.js",
+    "#functions/*": "./src/functions/*.js",
+    "#commands/*": "./src/commands/*.js",
+    "#events/*": "./src/events/*.js",
+    "#components/*": "./src/components/*.js",
+    "#menus/*": "./src/menus/*.js",
+    "#server/*": "./src/server/*.js",
+    "#i18n/*": "./src/i18n/*.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "bufferutil": "^4.0.9",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.4",
+    "i18next": "^26.0.1",
+    "i18next-fs-backend": "^2.6.1",
+    "mongoose": "^9.3.3",
+    "zlib-sync": "^0.1.9"
+  }
+}

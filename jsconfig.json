@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ESNext",
+    "checkJs": true,
+    "baseUrl": ".",
+    "paths": {
+      "#database/*": ["./src/database/*"],
+      "#functions/*": ["./src/functions/*"],
+      "#commands/*": ["./src/commands/*"],
+      "#events/*": ["./src/events/*"],
+      "#components/*": ["./src/components/*"],
+      "#menus/*": ["./src/menus/*"],
+      "#server/*": ["./src/server/*"],
+      "#i18n/*": ["./src/i18n/*"]
+    }
+  },
+  "exclude": ["node_modules"]
+}

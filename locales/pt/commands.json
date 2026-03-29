@@ -1,0 +1,11 @@
+{
+  "ping": {
+    "response": "🏓 Pong! Minha latência atual é de **{{ws}}ms**."
+  },
+  "v2test": {
+    "title": "🚀 Teste de Components V2"
+  },
+  "setprefix": {
+    "success": "✅ O prefixo deste servidor foi alterado para: `{{prefix}}`"
+  }
+}
